@@ -275,7 +275,7 @@ export function SecondaryButton({ children, href, icon: Icon }: { children: Reac
 }
 
 /** Primary button that opens the merchant registration modal. */
-export function BecomePartnerButton({ children = 'Become a partner — it’s free' }: { children?: React.ReactNode }) {
+export function BecomePartnerButton({ children = 'Become a partner — Merchant' }: { children?: React.ReactNode }) {
   const [open, setOpen] = useState(false)
   return (
     <>

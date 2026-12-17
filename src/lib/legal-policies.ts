@@ -131,7 +131,7 @@ export const DEFAULT_POLICIES: Record<PolicySlug, LegalPolicy> = {
       },
       {
         "title": "4. QR Code & Campaign Terms",
-        "body": "Promotional scratch cards, lucky number contests, and campaign QR assets deployed at merchant locations must be utilized in accordance with platform guidelines and promotional terms."
+        "body": "Promotional scratch cards, special offers, discount campaigns, and QR-based promotional materials provided by DAD at merchant locations must be used in accordance with platform guidelines and applicable promotional terms and conditions."
       },
       {
         "title": "5. Account Security & Compliance",

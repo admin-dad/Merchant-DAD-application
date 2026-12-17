@@ -195,7 +195,7 @@ function getSteps(referralPoints: number) {
     {
       step: "01",
       title: "Register your shop",
-      desc: "Share your business details and complete a quick digital KYC to apply as a Merchant Partner. No physical paperwork required.",
+      desc: "Provide your business details and complete a simple online registration process to become a DAD Merchant Partner. No physical paperwork required.",
       detail: "Under 2 minutes",
       icon: Store,
     },
@@ -223,7 +223,7 @@ function getSteps(referralPoints: number) {
     {
       step: "05",
       title: "Everyone earns",
-      desc: "Customers win cashback or rewards. You earn engagement credits and points, redeemable across the B2B & B2C ecosystem.",
+      desc: "Customers win Rewards or Facilities. You earn engagement credits and points, redeemable across the B2B & B2C ecosystem.",
       detail: "Automated ledger update",
       icon: Gift,
     },
@@ -289,7 +289,7 @@ const CAPABILITY_STATS = [
 ];
 
 const ONBOARDING_TIMELINE = [
-  { phase: "DAY 01", title: "Application & KYC", desc: "Submit your shop details and complete digital KYC entirely online." },
+  { phase: "DAY 01", title: "Application & KYC", desc: "Remove KYC and add Register and Complete My Profile and get Referral Code and QR Code to the Dashboard" },
   { phase: "DAY 02", title: "Verification & Approval", desc: "Our team reviews your application and approves your merchant account." },
   { phase: "DAY 03", title: "Kit Generation", desc: "Receive your Merchant ID, referral code, dashboard access, and digital QR." },
   { phase: "DAY 04", title: "Go Live", desc: "Print your QR, place it on the counter, and start earning points immediately." },
@@ -746,7 +746,7 @@ export default function RakvihLanding() {
                   className="group relative inline-flex items-center justify-center gap-2.5 overflow-hidden rounded-2xl bg-[#3E7A1C] px-8 py-4 text-sm font-semibold text-white shadow-[0_10px_30px_rgba(62,122,28,0.35)] transition-shadow duration-300 hover:shadow-[0_14px_36px_rgba(62,122,28,0.5)]"
                 >
                   <span className="absolute inset-0 -translate-x-full skew-x-12 bg-white/20 transition-transform duration-700 group-hover:translate-x-full" />
-                  <span className="relative">Become a partner — it&apos;s free</span>
+                  <span className="relative">Become a partner — Merchants</span>
                   <ArrowUpRight size={17} className="relative transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" />
                 </motion.button>
                 <motion.a
@@ -1016,7 +1016,7 @@ export default function RakvihLanding() {
                 "Customer scans the shop's unique QR at checkout.",
                 "Mobile number verified instantly via secure OTP.",
                 "Digital scratch card delivered to their browser.",
-                "Win or not, the interaction is logged to your dashboard.",
+                "Select or not select, the interaction is logged to your dashboard.",
                 "Merchant earns engagement credit and points automatically.",
               ].map((s, i, arr) => (
                 <StaggerItem key={i} className="relative flex gap-4 pb-5 last:pb-0">

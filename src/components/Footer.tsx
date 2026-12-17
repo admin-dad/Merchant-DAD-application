@@ -40,7 +40,6 @@ const COLUMNS: { title: string; links: { href: string; label: string }[] }[] = [
 
 const TRUST = [
   { icon: QrCode, label: 'QR rewards' },
-  { icon: ShieldCheck, label: 'OTP verified' },
   { icon: Gift, label: 'Instant points' },
 ]
 

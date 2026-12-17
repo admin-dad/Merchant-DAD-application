@@ -53,7 +53,7 @@ const merchantBenefitsList = [
   },
   {
     title: "Priority campaign access",
-    desc: "Early access to digital scratch card campaigns, lucky number contests and high-engagement promotional events.",
+    desc: "Early access to digital scratch card campaigns, exclusive promotional offers, exciting reward opportunities, and high-engagement promotional events.",
     icon: Zap,
     tag: "Campaigns",
   },

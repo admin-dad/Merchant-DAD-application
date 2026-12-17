@@ -127,7 +127,7 @@ export default function SiteWelcome({ onClose, onChoose }: { onClose: () => void
           </motion.h2>
 
           <motion.p custom={2} variants={fadeUp} initial="hidden" animate="show" id="welcome-desc" className="mt-3 text-sm leading-relaxed text-slate-600">
-            Connect your store to our merchant network. Let customers scan your shop QR, discover rewards, and keep coming back.
+            Connect your store to the DAD Merchant Network. Let customers scan your shop QR code, discover exclusive benefits, and keep coming back for more.
           </motion.p>
 
           <ul className="mt-6 space-y-3">

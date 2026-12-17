@@ -50,7 +50,7 @@ const customerJourneySteps = [
   },
   {
     title: "Scratch & win",
-    desc: "The customer scratches the digital card to reveal their number and instantly discovers if they have won a prize.",
+    desc: "The customer scratches the digital card to reveal their number and instantly discovers if they have won a Vouchers or Cupons.",
     icon: Gift,
   },
 ];
@@ -58,8 +58,8 @@ const customerJourneySteps = [
 const merchantOnboardingSteps = [
   {
     phase: "Phase 01",
-    title: "Registration & KYC",
-    desc: "Merchants register with business details, owner info, category, GST details and KYC documents through the portal.",
+    title: "Registration",
+    desc: "Merchants register with business details, owner info, category, GST details and documents through the portal.",
     icon: ClipboardCheck,
   },
   {
@@ -85,7 +85,7 @@ const merchantOnboardingSteps = [
 /* Hero side visual: compact "flow" card */
 function FlowCard() {
   const rows = [
-    { icon: Store, label: "Merchant registers", meta: "KYC in minutes", tone: "blue" },
+    { icon: Store, label: "Merchant registers", meta: "Sign in a minute", tone: "blue" },
     { icon: ShieldCheck, label: "Admin approves", meta: "24–48 hours", tone: "blue" },
     { icon: Smartphone, label: "Customer scans QR", meta: "No app needed", tone: "green" },
     { icon: Gift, label: "Everyone earns", meta: "+200 pts joining bonus", tone: "green" },

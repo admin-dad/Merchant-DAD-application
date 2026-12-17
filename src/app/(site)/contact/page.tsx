@@ -165,7 +165,7 @@ export default function ContactPage() {
                 Tell us a little about your business and what you need. Our team reviews every inquiry personally.
               </p>
               <ul className="relative mt-7 space-y-3">
-                {["Registration & KYC help", "QR & scratch card campaigns", "Points, wallet & billing", "Vendor & e-commerce questions"].map((t) => (
+                {["Registration & login help", "QR & scratch card campaigns", "Points, wallet & billing", "Vendor & e-commerce questions"].map((t) => (
                   <li key={t} className="flex items-center gap-2.5 text-sm">
                     <CheckCircle2 size={16} className="shrink-0 text-[#D7F5B8]" />
                     {t}

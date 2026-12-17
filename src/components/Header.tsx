@@ -168,7 +168,7 @@ export default function Header() {
                     className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#7BC142] to-[#3E7A1C] px-5 py-3.5 text-white shadow-lg shadow-[#3E7A1C]/30"
                   >
                     <Sparkles size={16} />
-                    <span>Become a partner — it&apos;s free</span>
+                    <span>Become a partner — Merchants</span>
                   </button>
                 </div>
               </motion.div>

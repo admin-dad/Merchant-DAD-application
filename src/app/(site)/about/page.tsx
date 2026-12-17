@@ -86,7 +86,7 @@ const stats = [
   { value: "200", label: "Joining points on approval" },
   { value: "100", label: "Referral points per merchant" },
   { value: "12+", label: "Business categories" },
-  { value: "₹5", label: "Max engagement charge per scan" },
+  { value: "₹0", label: "Max engagement charge per scan" },
 ];
 
 /* Hero side visual: stats mosaic */
