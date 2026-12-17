@@ -216,7 +216,7 @@ function getSteps(referralPoints: number) {
     {
       step: "04",
       title: "Customers scan & engage",
-      desc: "Walk-in customers scan your QR, verify their mobile number via OTP, and immediately receive a digital scratch card.",
+      desc: "Walk-in customers scan your QR, enter their mobile number, and immediately receive a digital scratch card.",
       detail: "Frictionless, no app",
       icon: Smartphone,
     },
@@ -247,7 +247,7 @@ function getFeatures(referralPoints: number) {
     {
       icon: QrCode,
       title: "QR Customer Engagement",
-      body: "A unique QR code turns every counter into a rewards moment. Scan, verify, and issue a digital scratch card in under 30 seconds.",
+      body: "A unique QR code turns every counter into a rewards moment. Scan and issue a digital scratch card in under 30 seconds.",
       accent: "leaf" as const,
     },
     {
@@ -276,7 +276,7 @@ const ACCENT_CLASSES: Record<
 
 const ECOSYSTEM = [
   { icon: Smartphone, title: "No App Required", body: "Customers don't need to download another app. The entire rewards flow works through the browser via QR scanning." },
-  { icon: ShieldCheck, title: "Bank-Grade Security", body: "Customer data is OTP-verified and encrypted. We do not store personal payment details on the merchant side." },
+  { icon: ShieldCheck, title: "Secure by Design", body: "Customer data is stored securely and encrypted. We do not store personal payment details on the merchant side." },
   { icon: PieChart, title: "Real-Time Analytics", body: "Understand your footfall, scan rates, and customer return frequency through an intuitive merchant dashboard." },
   { icon: Zap, title: "Offline-First Architecture", body: "Even if your internet drops for a minute, the QR routes locally and syncs the engagement data the moment you reconnect." },
 ];
@@ -289,7 +289,7 @@ const CAPABILITY_STATS = [
 ];
 
 const ONBOARDING_TIMELINE = [
-  { phase: "DAY 01", title: "Application & KYC", desc: "Remove KYC and add Register and Complete My Profile and get Referral Code and QR Code to the Dashboard" },
+  { phase: "DAY 01", title: "Register & Complete Profile", desc: "Register your shop, complete your profile, and get your referral code and QR code in your dashboard." },
   { phase: "DAY 02", title: "Verification & Approval", desc: "Our team reviews your application and approves your merchant account." },
   { phase: "DAY 03", title: "Kit Generation", desc: "Receive your Merchant ID, referral code, dashboard access, and digital QR." },
   { phase: "DAY 04", title: "Go Live", desc: "Print your QR, place it on the counter, and start earning points immediately." },
@@ -395,7 +395,7 @@ function HeroPhone({
 
       <motion.div {...float(0.6)} className="absolute bottom-8 left-2 z-20 flex items-center gap-2 rounded-full border border-[#0B2E7A]/10 bg-white px-3.5 py-2 shadow-xl shadow-[#0B2E7A]/10 sm:-left-2">
         <ShieldCheck size={15} className="text-[#3E7A1C]" />
-        <p className="text-[11px] font-semibold text-[#0B2E7A]">OTP verified · &lt;30s</p>
+        <p className="text-[11px] font-semibold text-[#0B2E7A]">Scan to reward · &lt;30s</p>
       </motion.div>
     </motion.div>
   );
@@ -1014,7 +1014,7 @@ export default function RakvihLanding() {
             <StaggerGroup className="mt-6 flex flex-col">
               {[
                 "Customer scans the shop's unique QR at checkout.",
-                "Mobile number verified instantly via secure OTP.",
+                "Customer enters their mobile number in seconds.",
                 "Digital scratch card delivered to their browser.",
                 "Select or not select, the interaction is logged to your dashboard.",
                 "Merchant earns engagement credit and points automatically.",

@@ -39,8 +39,8 @@ const customerJourneySteps = [
     icon: Store,
   },
   {
-    title: "Quick verification",
-    desc: "Customer enters or verifies basic contact information such as their mobile number and/or email address.",
+    title: "Quick details",
+    desc: "Customer enters basic contact information such as their mobile number and/or email address.",
     icon: Smartphone,
   },
   {
@@ -59,13 +59,13 @@ const merchantOnboardingSteps = [
   {
     phase: "Phase 01",
     title: "Registration",
-    desc: "Merchants register with business details, owner info, category, GST details and documents through the portal.",
+    desc: "Merchants register with business details, owner info and category through a simple online form in minutes.",
     icon: ClipboardCheck,
   },
   {
     phase: "Phase 02",
     title: "Admin approval",
-    desc: "The Super Admin reviews and verifies details to approve, reject, or manage merchant partner accounts securely.",
+    desc: "The Super Admin reviews details to approve, reject, or manage merchant partner accounts securely.",
     icon: UserCheck,
   },
   {
